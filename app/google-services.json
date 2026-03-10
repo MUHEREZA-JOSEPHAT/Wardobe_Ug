@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "624282847936",
+    "firebase_url": "https://cloth-shopping-7810a-default-rtdb.firebaseio.com",
+    "project_id": "cloth-shopping-7810a",
+    "storage_bucket": "cloth-shopping-7810a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624282847936:android:79e18a7c90dc92f4a67b25",
+        "android_client_info": {
+          "package_name": "com.example.clothshopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIyrXOT4hfOAgzipu1ZKA-dpd-qVoNGqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
